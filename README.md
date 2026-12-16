@@ -321,6 +321,8 @@ Pair with your desktop app to monitor and steer your agents from your phone.
 
 ## Developing
 
+For local setup, see [development](docs/development.md). For interface changes, check the [UI style guide](docs/STYLEGUIDE.md). Report sensitive issues through the [security policy](.github/SECURITY.md).
+
 Want to contribute or run locally? See our [CONTRIBUTING.md](.github/CONTRIBUTING.md) guide.
 
 <a href="https://github.com/stablyai/orca/graphs/contributors">
